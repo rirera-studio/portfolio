@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RIRERA STUDIO｜サムネイル・SNSバナー作品集</title>
-<meta name="description" content="YouTubeサムネイル、インスタ投稿・カルーセル・ストーリーズ、SNS・Web広告バナーの作品集です。スマホで小さく見ても伝わるデザインを作ります。">
+<title>RIRERA STUDIO｜サムネイル・SNSバナー・LP作品集</title>
+<meta name="description" content="YouTubeサムネイル、インスタ投稿・カルーセル・ストーリーズ、SNS・Web広告バナー、LP(ランディングページ)の作品集です。スマホで小さく見ても伝わるデザインを作ります。">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -90,7 +90,7 @@ section.darkb{ background:var(--dark); color:#F3ECE2; }
 @media (max-width:760px){ .sh p{ margin-left:0; } }
 
 /* できること */
-.svc{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+.svc{ display:grid; grid-template-columns:repeat(2,1fr); gap:20px; }
 .svc .card{ background:var(--card); border-radius:10px; padding:32px 30px 30px; border-top:3px solid var(--accent); }
 .svc .num{ font-family:var(--serif); color:var(--accent); font-size:13px; letter-spacing:.2em; font-weight:600; }
 .svc h3{ font-family:var(--serif); font-size:21px; font-weight:600; letter-spacing:.04em; margin-top:10px; }
@@ -112,7 +112,7 @@ section.darkb{ background:var(--dark); color:#F3ECE2; }
 .works{ display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:clamp(20px,2.4vw,32px); }
 .work{ min-width:0; grid-column:span 4; transition:opacity .35s, transform .35s; }
 .work.wide{ grid-column:span 6; }
-.work.hide{ display:none; }
+.work.hide{ display:none !important; }
 .work button.pic{ all:unset; display:block; width:100%; cursor:zoom-in; border-radius:8px; overflow:hidden; background:#fff; box-shadow:0 10px 28px -14px rgba(42,35,29,.4); position:relative; }
 .work button.pic img{ transition:transform .6s cubic-bezier(.2,.7,.2,1); }
 .work button.pic:hover img{ transform:scale(1.035); }
@@ -147,6 +147,9 @@ section.darkb{ background:var(--dark); color:#F3ECE2; }
 .work.estate{ grid-column:span 5; grid-row:span 2; }
 .work.sale{ grid-column:1/-1; display:grid; grid-template-columns:5fr 7fr; gap:clamp(20px,3vw,40px); align-items:center; }
 .work.sale .cap{ max-width:460px; }
+.work.lpw button.pic{ aspect-ratio:3/4; }
+.work.lpw button.pic img{ width:100%; height:100%; object-fit:cover; object-position:top; }
+.work.lpw .to-lp{ display:inline-block; margin-top:10px; font-size:13px; font-weight:700; color:var(--accent); }
 .sz{ font-size:11px; color:var(--accent); letter-spacing:.08em; font-weight:700; margin-bottom:8px; }
 .sizeset{ grid-column:span 7; display:grid; grid-template-columns:1fr 1fr; gap:20px; align-content:start; }
 .sizeset .full{ grid-column:1/-1; }
@@ -295,10 +298,10 @@ html.noanim .reveal{ opacity:1; transform:none; transition:none; }
   <div class="wrap">
     <div>
       <div class="eyebrow">PORTFOLIO</div>
-      <p class="kind">YouTubeサムネイル・SNS画像の制作</p>
+      <p class="kind">YouTubeサムネイル・SNS画像・LPの制作</p>
       <h1>小さく見ても、<br><em>ひと目で伝わる</em><br>デザインを。</h1>
       <div class="rule"></div>
-      <p class="lead">リレラスタジオは、YouTubeサムネイル、インスタ投稿、広告バナーを作る小さなデザインスタジオです。スマホの一覧の中で指が止まり、内容がすぐにわかる形に仕上げます。</p>
+      <p class="lead">リレラスタジオは、YouTubeサムネイル、インスタ投稿、広告バナー、LPを作る小さなデザインスタジオです。スマホの一覧の中で指が止まり、内容がすぐにわかる形に仕上げます。</p>
       <ul class="facts" aria-label="ご依頼の条件">
         <li><b>1,500</b>円〜<small>サムネイル1枚</small></li>
         <li><b>2〜3</b>日<small>初稿の目安(契約・素材受領後)</small></li>
@@ -331,6 +334,8 @@ html.noanim .reveal{ opacity:1; transform:none; transition:none; }
         <p>キャンペーン告知、カルーセル投稿(複数枚)、ストーリーズ。保存やタップにつながる流れと、アカウントの統一感を大切にします。</p></div>
       <div class="card reveal"><div class="num">03</div><h3>広告バナー</h3><div class="size">1080×1080 ／ 1200×628 ／ 300×250 ／ 728×90 など</div>
         <p>SNS広告・Web広告のバナー。1つのデザインを、出す場所に合わせた複数のサイズに作り分けます。</p></div>
+      <div class="card reveal"><div class="num">04</div><h3>LP(ランディングページ)</h3><div class="size">スマホ向け・1ページ ／ Figma・Canva・HTML</div>
+        <p>体験の予約・無料相談・初回のご予約など、申し込みまでの1ページ。読む人の不安に答える順番で組み立てます。</p></div>
     </div>
     <ul class="points">
       <li class="reveal"><b>POINT 01</b><strong>小さく表示しても読める</strong><small>スマホの一覧と同じ大きさに縮めて、文字の大きさと配色を確かめます。</small></li>
@@ -345,10 +350,11 @@ html.noanim .reveal{ opacity:1; transform:none; transition:none; }
   <div class="wrap">
     <div class="sh reveal"><div><span class="no">WORKS</span><h2>作品</h2></div><p>画像を押すと拡大できます。掲載作品はすべて、架空のクライアントを想定した自主制作の作例です。</p></div>
     <div class="filters" role="group" aria-label="作品の種類で絞り込む">
-      <button type="button" data-f="all" aria-pressed="true">すべて<span>18点</span></button>
+      <button type="button" data-f="all" aria-pressed="true">すべて<span>21点</span></button>
       <button type="button" data-f="yt" aria-pressed="false">YouTubeサムネイル<span>6点</span></button>
       <button type="button" data-f="ig" aria-pressed="false">インスタ<span>5点</span></button>
       <button type="button" data-f="bn" aria-pressed="false">広告バナー<span>7点</span></button>
+      <button type="button" data-f="lp" aria-pressed="false">LP<span>3点</span></button>
       <button type="button" data-f="shop" aria-pressed="false">お店・SNS向け<span>12点</span></button>
     </div>
 
@@ -400,6 +406,15 @@ html.noanim .reveal{ opacity:1; transform:none; transition:none; }
         <div class="cap"><span class="tag">SALE</span><h3>洋菓子店の予約のご案内(2案)</h3><p>同じ写真・同じ商品で、伝えたいことに合わせて主役を変えました。割引を伝える案は「ご予約で10%OFF」を、気持ちを伝える案は「今日のありがとうに、ケーキをひとつ。」を主役に。ご依頼のときは、一番伝えたいことをお聞きしてから主役を決めます。</p></div></article>
       <article class="work sale" data-cat="bn"><div><div class="sz">1080 × 1080 ／ SNS広告</div><button class="pic" type="button"><img src="img/cosme.jpg" alt="化粧水の広告バナー。水の上の瓶と「初回限定 990円」「初回990円で試す」のボタン" loading="lazy"></button></div>
         <div class="cap"><span class="tag">COSME</span><h3>化粧水の初回限定の広告</h3><p>商品名と容量のすぐ下に、季節の悩みと「うるおいを。」。値段を見出しの下に大きく置き、ボタンにも値段を入れて、押す前に条件がわかるようにしました。</p></div></article>
+
+      <!-- LP -->
+      <div class="group-t" data-cat="lp"><h3>LP(ランディングページ)</h3><span>スマホ向け・1ページ。HTML のページ、Figma・Canva の編集データでお渡しできます</span></div>
+      <article class="work lpw" data-cat="lp"><button class="pic" type="button"><img src="img/lp-pilates.jpg" alt="マシンピラティスの初回体験のLP。縦書きの「背すじが、うれしい。」と、マシンの上で腕をのばす女性" loading="lazy"></button>
+        <div class="cap"><span class="tag">LP ／ 体験の予約</span><h3>美容整体とマシンピラティス</h3><p>はじめての人の「からだがかたい」「入会をすすめられそう」に、申し込みの前に答えます。時間と料金を最初の画面に置きました。</p><a class="to-lp" href="lp/pilates/">スマホで動くページを開く →</a></div></article>
+      <article class="work lpw" data-cat="lp"><button class="pic" type="button"><img src="img/lp-nurse.jpg" alt="看護師の転職相談のLP。「辞めるかどうかは、話してから。」と、空を見上げる看護師" loading="lazy"></button>
+        <div class="cap"><span class="tag">LP ／ 無料相談</span><h3>看護師の転職相談</h3><p>迷っている人が、決める前に話せる入口に。「求人は、移ると決めてから」と、しつこくされない理由を先に伝えます。</p><a class="to-lp" href="lp/nurse/">スマホで動くページを開く →</a></div></article>
+      <article class="work lpw" data-cat="lp"><button class="pic" type="button"><img src="img/lp-brow.jpg" alt="眉とまつげのサロンのLP。「寝ぼけた顔も、ちゃんと眉。」と、朝のまくらの上の女性" loading="lazy"></button>
+        <div class="cap"><span class="tag">LP ／ 初回予約</span><h3>眉とまつげのサロン</h3><p>朝の身じたくが楽になる、という手に入るものを主役に。施術の前に聞くことと、取りやめの決まりまでを1ページにまとめました。</p><a class="to-lp" href="lp/brow/">スマホで動くページを開く →</a></div></article>
     </div>
     <div class="works-end reveal"><p>このような画像を依頼したい方へ</p><a class="to-contact" href="#contact">見積り相談の準備を見る →</a></div>
   </div>
@@ -446,11 +461,12 @@ html.noanim .reveal{ opacity:1; transform:none; transition:none; }
         <tr><td>カルーセル投稿<small>3枚</small></td><td>4,000<span>円〜</span></td></tr>
         <tr><td>広告バナー<small>1サイズ</small></td><td>2,000<span>円〜</span></td></tr>
         <tr><td>同じデザインのサイズ展開<small>1サイズ追加</small></td><td>800<span>円〜</span></td></tr>
+        <tr><td>LPのデザイン<small>スマホ向け・1ページ(Figma または Canva)</small></td><td>20,000<span>円〜</span></td></tr>
         <tr class="ex"><td colspan="2"><b>例</b>広告バナーを、作品例と同じ4サイズで作る場合<span class="calc">2,000円 ＋ 800円 × 3 ＝ <strong>4,400円〜</strong></span></td></tr>
       </table>
       <div class="cond reveal">
         <dl>
-          <dt>納品データ</dt><dd>PNG・JPG・PSD(レイヤー分け。使用フォント名もお伝えします)</dd>
+          <dt>納品データ</dt><dd>PNG・JPG・PSD(レイヤー分け。使用フォント名もお伝えします)。LPは Figma・Canva の編集データ、ご希望でHTMLも</dd>
           <dt>修正</dt><dd>2回まで無料。まとめていただいたご指摘を反映してお返しするまでを1回と数えます(カルーセルは3枚で1件)</dd>
           <dt>サイズ展開</dt><dd>サイズに合わせた写真の位置調整と、文字の組み直しを含みます</dd>
           <dt>料金に含むもの</dt><dd>初稿1案・修正2回・上の3形式での納品</dd>
