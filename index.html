@@ -67,12 +67,13 @@ a{ color:inherit; }
 .btn.main:hover{ background:var(--accent); transform:translateY(-2px); }
 .btn.ghost{ border:1px solid var(--ink); }
 .btn.ghost:hover{ background:var(--ink); color:#fff; }
-.collage{ background:var(--dark); border-radius:16px; padding:clamp(18px,2.6vw,34px); display:grid; grid-template-columns:1fr .87fr; grid-template-areas:"a a" "b d" "c d"; gap:clamp(12px,1.5vw,20px); align-items:start; box-shadow:0 30px 60px -30px rgba(31,26,22,.55); }
+.collage{ background:var(--dark); border-radius:16px; padding:clamp(18px,2.6vw,34px); display:grid; grid-template-columns:1fr 2.12fr; grid-template-areas:"a a" "b d" "c d"; gap:clamp(12px,1.5vw,20px); align-items:start; box-shadow:0 30px 60px -30px rgba(31,26,22,.55); }
 .collage figure{ margin:0; animation:rise .9s cubic-bezier(.2,.7,.2,1) both; }
 .collage figure img{ border-radius:6px; box-shadow:0 10px 26px rgba(0,0,0,.45); }
 .collage figcaption{ font-size:10px; letter-spacing:.24em; color:#B9AA9A; margin-bottom:7px; }
 .collage .c1{ grid-area:a; animation-delay:.05s; }
-.collage .c2{ grid-area:d; animation-delay:.2s; }
+.collage .c2{ grid-area:d; animation-delay:.2s; align-self:stretch; display:flex; flex-direction:column; }
+.collage .c2 img{ flex:1 1 auto; min-height:0; width:100%; object-fit:cover; object-position:50% 50%; } /* 右の1枚の下を、左の2枚の下にそろえる(12/4) */
 .collage .c3{ grid-area:b; animation-delay:.35s; }
 .collage .c4{ grid-area:c; animation-delay:.5s; }
 @keyframes rise{ from{ opacity:0; transform:translateY(24px); } to{ opacity:1; transform:none; } }
@@ -315,10 +316,10 @@ html.noanim .reveal{ opacity:1; transform:none; transition:none; }
       <a class="to-contact" href="#contact">依頼が決まっている方は、見積り相談の準備へ →</a>
     </div>
     <div class="collage" aria-hidden="true">
-      <figure class="c1"><img src="img/love3.jpg" alt=""><figcaption>YOUTUBE</figcaption></figure>
-      <figure class="c2"><img src="img/salon3.jpg" alt=""><figcaption>INSTAGRAM</figcaption></figure>
-      <figure class="c3"><img src="img/s1200.jpg" alt=""><figcaption>AD BANNER</figcaption></figure>
-      <figure class="c4"><img src="img/money6.jpg" alt=""><figcaption>YOUTUBE</figcaption></figure>
+      <figure class="c1"><img src="img/beauty5.jpg" alt=""><figcaption>YOUTUBE</figcaption></figure>
+      <figure class="c2"><img src="img/cosme2.jpg" alt=""><figcaption>AD BANNER</figcaption></figure>
+      <figure class="c3"><img src="img/money6.jpg" alt=""><figcaption>YOUTUBE</figcaption></figure>
+      <figure class="c4"><img src="img/salon3.jpg" alt=""><figcaption>INSTAGRAM</figcaption></figure>
     </div>
   </div>
 </section>
