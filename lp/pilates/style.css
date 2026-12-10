@@ -24,3 +24,15 @@ header{position:absolute;z-index:5;left:20px;right:20px;top:8px;display:flex;jus
 @media(min-width:760px){body{font-size:18px}.act p,.n,.plan .t,.book .t{font-size:16px}.why dl{grid-template-columns:1fr 1fr}.flow b{font-size:54px}.ps b{font-size:min(3vw,42px)}header .hb{background:var(--w);padding:0 18px;border-radius:22px}footer{font-size:15px}}@media(max-width:359px){.two h3{font-size:20px;letter-spacing:0}}
 @media(min-width:760px) and (max-width:1099px){.fv img{height:100%;width:56vw;top:0;object-fit:cover;object-position:62% 78%}}
 @media(max-width:699px){.act p:first-child{font-size:14px;letter-spacing:-.02em;white-space:nowrap}}@media(max-width:359px){.act p:first-child{font-size:12.5px}}
+
+/* v2(2026-12-10):final-check の LP。最初の画面に細い線の印3つ、ボタンに何が起きるか、見出しの丸はキャッチだけ */
+.act .mark{display:flex;justify-content:space-between;gap:6px;margin-bottom:12px;text-align:center;font:500 12.5px/1.45 "Zen Kaku Gothic New",sans-serif}
+.mark li{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}
+.mark i{display:grid;place-items:center;width:50px;height:50px;border:1px solid currentColor;border-radius:50%}
+.mark svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.mark b{font:500 17px/1.3 var(--m)}
+.cta{flex-direction:column;gap:5px;padding:9px 0}
+.cta small{font:500 12.5px/1 "Zen Kaku Gothic New",sans-serif;letter-spacing:.02em}
+@media(min-width:760px){.act .mark{justify-content:flex-start;gap:22px}.mark li{flex:none}}
+@media(max-width:759px){.fv img{top:-64px;left:-10vw}.act{padding-top:100px;background:linear-gradient(#f8f4ec00,#f8f4ecee 26%,var(--w) 34%)}.act p{font-size:13.5px}}
+@media(min-width:760px){.fv img{top:-19vw}}
