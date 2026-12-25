@@ -43,3 +43,15 @@ h1 span+span{font-size:54px}h1 span+span{letter-spacing:.02em}.min b{color:#a56f
 .mac li:before{width:44px}
 @media(min-width:760px){.mac li:before{width:84px}}
 @media(max-width:759px){.mac li:before{width:24px}}
+
+/* 2026-12-25:拡大の点検で見つけた所の直し */
+select{appearance:none;-webkit-appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%235a3f38' stroke-width='1.6'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 20px center}
+.cta small{margin-left:0}
+.mac li{left:var(--x);top:var(--y);width:0;height:0;padding:0!important;background:none!important}
+.mac li:before{left:0;top:auto;width:0!important;height:40px;border:0;border-left:1px solid #fff}.mac .up:before{bottom:0}.mac .dn:before{top:0}
+.mac li:after{content:'';position:absolute;left:-3px;width:7px;height:7px;border-radius:50%;background:#fff}.mac .up:after{bottom:-3px}.mac .dn:after{top:-3px}
+.mac span{position:absolute;left:0;translate:-50% 0;padding:6px 10px;background:#3a1d10b8;line-height:1.2}.mac .up span{bottom:40px}.mac .dn span{top:40px}.mac .l span{translate:-22px 0}
+@media(min-width:760px){.mac li{left:var(--X);top:var(--Y)}.act .mark{margin-bottom:22px}.act p{margin-bottom:20px}}
+@media(max-width:759px){.act{background:linear-gradient(#faf5f000,#faf5f0e6 26%,var(--w) 40%)}}
+
+@media(min-width:760px){.min p:first-child{grid-row:1;grid-column:1/3;align-self:end;margin:0 0 24px}.min b{grid-row:2/4}.min i{grid-row:3}.min h2{grid-row:2}.min .t{grid-row:3}}

@@ -36,3 +36,9 @@ header{position:absolute;z-index:5;left:20px;right:20px;top:8px;display:flex;jus
 @media(min-width:760px){.act .mark{justify-content:flex-start;gap:22px}.mark li{flex:none}}
 @media(max-width:759px){.fv img{top:-64px;left:-10vw}.act{padding-top:100px;background:linear-gradient(#f8f4ec00,#f8f4ecee 26%,var(--w) 34%)}.act p{font-size:13.5px}}
 @media(min-width:760px){.fv img{top:-19vw}}
+
+/* 2026-12-25:拡大の点検で見つけた所の直し */
+select{appearance:none;-webkit-appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%234a382b' stroke-width='1.6'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 20px center}
+.who h2{margin-left:-.5em}
+@media(max-width:759px){.ps .m,.ps .m+div{border-top:0}}
+@media(min-width:760px){.two img{border-radius:0 22vw 0 0}}
